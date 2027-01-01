@@ -1,0 +1,47 @@
+---
+export interface Props {
+  basePotion: string;
+  reagent: string;
+  strong: string;
+  long: string;
+  splash: string;
+  lingering: string;
+}
+
+const { basePotion, reagent, long, strong, splash, lingering } = Astro.props;
+---
+
+<div class="text-center">
+  <h3>Brewing Stand</h3>
+  <div class="row text-left">
+    <ul class="required-items">
+      <li class="text-center">Standard Recipe</li>
+      <li>{basePotion}</li>
+      <li>{reagent}</li>
+    </ul>
+    <ul class="required-items">
+      <li>Long: {long}</li>
+      <li>Strong: {strong}</li>
+      <li>Splash: {splash}</li>
+      <li>Lingering: {lingering}</li>
+    </ul>
+  </div>
+</div>
+
+<style>
+  .required-items {
+    list-style: none;
+    max-width: 26em;
+  }
+  .text-left {
+    text-align: left;
+    margin-left: 1em;
+    margin-right: 1em;
+  }
+  .text-left:first-child {
+    margin-left: 0em;
+  }
+  .text-left:last-child {
+    margin-right: 0em;
+  }
+</style>

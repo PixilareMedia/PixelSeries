@@ -9,7 +9,9 @@ const { href, name, img } = Astro.props;
 ---
 
 <div class="col">
-  <a class="internal-links" href=`/pixel-craft/season-6/custom-items/${href}`><img src=`/images/pixel-craft/season-6/custom-items/${img}` alt=`An image of the requirments of the ${name}`./></a>
+  <a class="internal-links" href=`/pixel-craft/season-6/custom-items/${href}`>
+    <img src=`/images/pixel-craft/season-6/custom-items/${img}` alt=`An image of the requirments of the ${name}.`/>
+  </a>
   <p>This is what is required to make the {name}.</p>
 </div>
 
